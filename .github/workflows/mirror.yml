@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 env:
-  STATES: SP
+  STATES: SP MT TO
 
 jobs:
   mirror:
